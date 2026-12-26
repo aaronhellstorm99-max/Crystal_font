@@ -1,0 +1,6 @@
+{
+  "name": "Crystal Front",
+  "description": "A 3D low-poly real-time strategy game. Build your base, earn crystals and energy, train chibi infantry and tanks, and destroy the enemy headquarters in single player or multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

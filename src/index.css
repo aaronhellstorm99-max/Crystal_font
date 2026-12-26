@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+:root {
+  --cf-panel: #fff7fb;
+  --cf-panel-strong: rgba(255, 247, 251, 0.96);
+  --cf-ink: #3b2f52;
+  --cf-ink-muted: #6e5f87;
+  --cf-edge: #f08fc0;
+  --cf-hot: #ffe27a;
+  --cf-accent: #2f6fdb;
+  --cf-danger: #d8483e;
+  --cf-shadow: 0 3px 0 rgba(59, 47, 82, 0.12);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --cf-panel: #2c2440;
+    --cf-panel-strong: rgba(44, 36, 64, 0.96);
+    --cf-ink: #fbeaff;
+    --cf-ink-muted: #c8b6de;
+    --cf-edge: #f08fc0;
+    --cf-hot: #ffe27a;
+    --cf-shadow: 0 3px 0 rgba(0, 0, 0, 0.35);
+    color-scheme: dark;
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #bfe4ff;
+  color: var(--cf-ink);
+  font-family: ui-rounded, 'Nunito', system-ui, -apple-system, sans-serif;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.cf-panel {
+  background: var(--cf-panel-strong);
+  border: 2px solid var(--cf-edge);
+  border-radius: 14px;
+  box-shadow: var(--cf-shadow);
+  color: var(--cf-ink);
+}
+
+.cf-btn {
+  font: inherit;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1.25;
+  background: transparent;
+  color: var(--cf-ink);
+  border: 2px solid var(--cf-edge);
+  border-radius: 8px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease, transform 80ms ease;
+}
+
+.cf-btn:hover:not(:disabled),
+.cf-btn:focus-visible:not(:disabled) {
+  background: var(--cf-hot);
+  color: #17261f;
+  outline: none;
+}
+
+.cf-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.cf-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.cf-btn-active {
+  background: var(--cf-hot);
+  color: #17261f;
+}
+
+.cf-btn-primary {
+  background: var(--cf-edge);
+  color: #2b1d3d;
+}
+
+.cf-btn-primary:hover:not(:disabled),
+.cf-btn-primary:focus-visible:not(:disabled) {
+  background: var(--cf-hot);
+  color: #17261f;
+}
+
+.cf-admin-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cf-admin-scroll::-webkit-scrollbar-thumb {
+  background: var(--cf-edge);
+  border-radius: 3px;
+}
